@@ -230,3 +230,59 @@
         padding: 18px;
     }
 }
+
+/* Usuários cadastrados */
+.users-panel {
+    width: 100%;
+}
+
+.users-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.user-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    border: 1px solid #e5eaf1;
+    border-radius: 9px;
+    color: #334155;
+    font-size: 13px;
+    background: white;
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #eff6ff;
+    color: #2563eb;
+    flex-shrink: 0;
+}
+
+.users-message {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.users-message.error {
+    color: #dc2626;
+}
+
+@media (max-width: 768px) {
+    .users-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .users-list {
+        grid-template-columns: 1fr;
+    }
+}
