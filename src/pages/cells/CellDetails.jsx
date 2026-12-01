@@ -544,7 +544,7 @@ async function handleAddNotice(event) {
 
                                 <Avatar
                                     name={cell.adminId.name}
-                                    photo={cell.adminId.photo}
+                                    photo={`/avatars/${cell.adminId.photo}.png`}
                                     size="large"
                                 />
 
@@ -652,7 +652,7 @@ async function handleAddNotice(event) {
 
                                             <Avatar
                                                 name={user.name}
-                                                photo={user.photo}
+                                                photo={`/avatars/${user.photo}.png`}
                                             />
 
                                             <div className="member-info">
@@ -701,7 +701,8 @@ async function handleAddNotice(event) {
 
                                         <Avatar
                                             name={member.name}
-                                            photo={member.photo}
+                                            photo={`/avatars/${member.photo}.png`}
+                                            
                                         />
 
                                         <div className="member-info">
@@ -885,7 +886,7 @@ async function handleAddNotice(event) {
 
                                             <Avatar
                                                 name={video.authorId?.name || "Usuário"}
-                                                photo={video.authorId?.photo}
+                                                photo={`/avatars/${video.authorId?.photo}.png`}
                                             />
 
                                             <div>
@@ -1055,7 +1056,7 @@ async function handleAddNotice(event) {
 
                                         <Avatar
                                             name={notice.authorId?.name || "Usuário"}
-                                            photo={notice.authorId?.photo}
+                                            photo={`/avatars/${notice.authorId?.photo}.png`}
                                         />
 
                                         <div>

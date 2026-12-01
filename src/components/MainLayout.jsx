@@ -171,7 +171,27 @@ function MainLayout() {
                     <div className="topbar-user">
 
                         <div className="user-avatar">
-                            <UserRound size={20} />
+                            {user?.photo ? (
+                                <img
+                                    src={
+                                        user.photo.startsWith("http")
+                                            ? user.photo
+                                            : `/avatars/${user.photo}.png`
+                                    }
+                                    alt={`Foto de perfil de ${userName}`}
+                                    onError={(e) => {
+                                        e.currentTarget.style.display = "none";
+                                        e.currentTarget.nextSibling.style.display = "block";
+                                    }}
+                                />
+                            ) : null}
+
+                            <UserRound
+                                size={20}
+                                style={{
+                                    display: user?.photo ? "none" : "block"
+                                }}
+                            />
                         </div>
 
                         <div className="user-info">
