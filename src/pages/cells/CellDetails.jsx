@@ -60,10 +60,10 @@ function CellDetails() {
         currentUser?.role === "master" ||
         (
             currentUser?.role === "admin" &&
-            String(currentUser?._id) === String(
-                cell?.adminId?._id || cell?.adminId
-            )
+            String(currentUser?.id || currentUser?._id) ===
+            String(cell?.adminId?._id || cell?.adminId)
         );
+        
 
     const roles = {
         master: "Master",
